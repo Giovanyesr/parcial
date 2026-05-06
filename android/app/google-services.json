@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62799600243",
+    "project_id": "ecofresh-cee63",
+    "storage_bucket": "ecofresh-cee63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62799600243:android:1e377e8e1f753b01766806",
+        "android_client_info": {
+          "package_name": "com.ecofresh.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpG7LnUJAZBoH1OqQfO_6Nk_6Za-3CgUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
